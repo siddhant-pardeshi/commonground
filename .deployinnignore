@@ -1,0 +1,21 @@
+# Files DeployInn does not need to build and serve this app.
+# .env*, node_modules, .git and .next are never sent anyway.
+
+# Working folders of a local security scanner.
+.mimosa/
+**/.mimosa/
+
+# Local agent tooling notes.
+AGENTS.md
+
+# The event's photographs and clips, and the pictures made from them for the repository page.
+docs/
+
+# One-off tools: the event media pipeline and the README's animated scenes.
+scripts/
+
+# The repository page itself, which shows the pictures in docs/.
+README.md
+
+# Left behind by the type checker.
+tsconfig.tsbuildinfo
